@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap");
+:root {
+  --red: hsl(14, 86%, 42%);
+  --green: hsl(159, 69%, 38%);
+  --rose-50: hsl(20, 50%, 98%);
+  --rose-100: hsl(13, 31%, 94%);
+  --rose-300: hsl(14, 25%, 72%);
+  --rose-400: hsl(7, 20%, 60%);
+  --rose-500: hsl(12, 20%, 44%);
+  --rose-900: hsl(14, 65%, 9%);
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: var(--rose-100);
+}
+* {
+  font-family: "Red Hat Text", sans-serif;
+}
+/* bg color default */
+.bg-red {
+  background: var(--red) !important;
+}
+.bg-green {
+  background: var(--green) !important;
+}
+.bg-rose-50 {
+  background: var(--rose-50) !important;
+}
+.bg-rose-100 {
+  background: var(--rose-100) !important;
+}
+.bg-rose-300 {
+  background: var(--rose-300) !important;
+}
+.bg-rose-400 {
+  background: var(--rose-400) !important;
+}
+.bg-rose-500 {
+  background: var(--rose-500) !important;
+}
+.bg-rose-900 {
+  background: var(--rose-900) !important;
+}
+
+/* text color default */
+.text-red {
+  color: var(--red) !important;
+}
+.text-green {
+  color: var(--green) !important;
+}
+.text-rose-50 {
+  color: var(--rose-50) !important;
+}
+.text-rose-100 {
+  color: var(--rose-100) !important;
+}
+.text-rose-300 {
+  color: var(--rose-300) !important;
+}
+.text-rose-400 {
+  color: var(--rose-400) !important;
+}
+.text-rose-500 {
+  color: var(--rose-500) !important;
+}
+.text-rose-900 {
+  color: var(--rose-900) !important;
+}
+.fs-7 {
+  font-size: 0.875rem;
+}
+.fs-8 {
+  font-size: 0.75rem;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
